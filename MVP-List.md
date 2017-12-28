@@ -52,5 +52,18 @@
 
 
 
+# TimeLine
 
-
+| Day # | Date | Notes | MVPs to have Completed |
+| ------------- | ------------- | ------------- | ------------- |
+| 1  | 01/02/2018  | Half Day  | Host on Heroku  |
+| 2  |  01/03/2018  |   | User Auth  |
+| 3  |  01/04/2018  |   |   |
+| 4  |  01/05/2018  |   | Friends  |
+| 5  |  01/06/2018  |   |   |
+| 6  |  01/07/2018  |   | Bills  |
+| 7  |  01/08/2018  |   |   |
+| 8  |  01/09/2018  |   | Transaction History  |
+| 9  |  01/10/2018  |   |   |
+| 10  |  01/11/2018  |   | Comments  |
+| 11  |  01/12/2018  | Present at Noon  | Production Read Me  |
