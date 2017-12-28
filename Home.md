@@ -15,5 +15,5 @@ Welcome to the SplitIt wiki!
 
 [Routes](Routes)
 
-[Schema](Schema)
+[Schema](Database-Schema)
 
