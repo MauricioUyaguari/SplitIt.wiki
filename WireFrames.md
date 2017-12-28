@@ -24,4 +24,7 @@
 
 <img src="https://image.ibb.co/gJuUMb/6_Add_Bill.png" alt="6_Add_Bill" border="0">
 
+# Bill Show Component 
+<img src="https://image.ibb.co/ejPTEw/Screenshot_2017_12_28_10_46_49.png" alt="Screenshot_2017_12_28_10_46_49" border="0">
+
 
