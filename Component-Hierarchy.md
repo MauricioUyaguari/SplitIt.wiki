@@ -71,10 +71,10 @@
 
 # Bill Show Component
 * Bill Description + Comments 
-* * Bill Description
-* * * has all the bill information
-* * Comments 
-* * * All Comment Information
+  * Bill Description
+    * has all the bill information
+  * Comments 
+      All Comment Information
 
 
 
