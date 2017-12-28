@@ -28,7 +28,7 @@
     * Visual Chart/Graph
 
 # Left Nav Component
-* User Component + Friend Component + Group Component
+* User Component + Friend Component 
   * User Component
     * DashBoard Link
     * User Bill Index Link
@@ -38,13 +38,10 @@
     * Friend Index 
       * Link to Friend Show
 
-    Group Component
-     Group Create Button
-    * Group Index 
-      * Link to Group Show
+
 
 # AddingBillContainer + AddBill Form + SplitBillForm
-* Bill Add(can be used for friends or groups)
+* Bill Add
 * Split Add(will have a bill id)
 
 # Bill Index Container + Bill Index
@@ -66,6 +63,19 @@
   * Bill Index Summary
     * Friend Group Summary
     * Friend Bill Summary
+
+# Transaction/ Activity Show Component 
+* Left Nav Component 
+* Main Activity Component 
+    * Transaction for the user
+
+# Bill Show Component
+* Bill Description + Comments 
+* * Bill Description
+* * * has all the bill information
+* * Comments 
+* * * All Comment Information
+
 
 
 
