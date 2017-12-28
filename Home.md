@@ -15,5 +15,5 @@ Welcome to the SplitIt wiki!
 
 [Routes](Routes)
 
-[Schema](https://github.com/MauricioUyaguari/TheBill/wiki/Database-Schema)
+[Schema](Schema)
 
