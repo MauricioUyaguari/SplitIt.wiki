@@ -10,11 +10,7 @@ Content: Main home page Route: /dashboard
 
 Content: Activity Page showing all comments etc. Path: /activity
 
-Content: Expenses Path: Expenses
-
 Content: Friend page  Path: /friends/:friendId
-
-content: group page Path: /groups/groupid
 
 Content: Bill Path: /Bill/Bill_id
 
