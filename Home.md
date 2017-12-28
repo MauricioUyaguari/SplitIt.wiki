@@ -4,7 +4,6 @@ Welcome to the SplitIt wiki!
 
 # SplitIt Design Documents
 
-TheBill Live 
 
 [MVP List](MVP-List)
 
