@@ -1,6 +1,6 @@
 # Session WireFram
 
-# # Main Sign Up WireFrame
+## Main Sign Up WireFrame
 <img src="https://image.ibb.co/mfgOEw/1_Login.png" alt="1_Login" border="0">
 
 
@@ -18,9 +18,9 @@
 
 # Add Bill/ Split 
 
-# # Bill Component (add amount and description of bill) 
+## Bill Component (add amount and description of bill) 
 
-# # Split Component (add who you splitting with and their amount). 
+## Split Component (add who you splitting with and their amount). 
 
 <img src="https://image.ibb.co/gJuUMb/6_Add_Bill.png" alt="6_Add_Bill" border="0">
 
