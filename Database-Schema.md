@@ -10,7 +10,7 @@ Schema
 | session_token | string | required |
 
 
-#Friend Model 
+# Friend Model 
 
 | Column Name  | Data Type | Details |
 | ------------- | ------------- | ------------- | 
