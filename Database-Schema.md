@@ -25,7 +25,9 @@ Schema
 | Title  | String  | Required |
 | Description  | string | optional  |
 | Date | Date | required but defaulted to today |
-| Total Amt | Float | required |
+| payer_id | integer | required |
+| Total_Amt | Float | required |
+
 
 
 # Split Model 
@@ -40,7 +42,7 @@ Schema
 | Column Name  | Data Type | Details |
 | ------------- | ------------- | ------------- | 
 | Payer_Id  | Integer  | Required |
-| Split_Id | Integer  | Required |
+| receiver_id | Integer  | Required |
 | Amount_Payed  | Float  | Required |
 | Date | Date | Required but defaulted to today |
 
@@ -52,4 +54,3 @@ Schema
 | Body  | Text  | Required |
 | Author_Id  | Integer  | Required |
 | Bill_Id  | Integer  | Required |
-| Parent_Comment_Id | Integer | null accepted if parent |
