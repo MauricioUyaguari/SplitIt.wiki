@@ -25,7 +25,6 @@ Schema
 | Title  | String  | Required |
 | Description  | string | optional  |
 | Date | Date | required but defaulted to today |
-| Image_url | string | required but defaulted |
 | Total Amt | Float | required |
 
 
