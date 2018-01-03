@@ -10,6 +10,14 @@ Schema
 | session_token | string | required |
 
 
+#Friend Model 
+
+| Column Name  | Data Type | Details |
+| ------------- | ------------- | ------------- | 
+| user_id  | integer | Required |
+| friend_id  | integer | required  |
+
+
 # Bill Model
 
 | Column Name  | Data Type | Details |
